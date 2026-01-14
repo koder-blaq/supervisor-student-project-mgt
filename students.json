@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": "stu1",
+      "fullName": "Aliyu Musa",
+      "matric": "CSC123",
+      "session": "2024/2025",
+      "supervisorId": "sup1"
+    },
+    {
+      "id": "stu2",
+      "fullName": "Aliyu Musa",
+      "matric": "CSC123",
+      "session": "2024/2025",
+      "supervisorId": "sup1"
+    },
+    {
+      "id": "stu3",
+      "fullName": "Aliyu Musa",
+      "matric": "CSC123",
+      "session": "2024/2025",
+      "supervisorId": "sup1"
+    },
+    {
+      "id": "stu4",
+      "fullName": "Aliyu Musa",
+      "matric": "CSC123",
+      "session": "2024/2025",
+      "supervisorId": "sup1"
+    },
+    {
+      "id": "stu5",
+      "fullName": "Jane Bello",
+      "matric": "CSC456",
+      "session": "2024/2025",
+      "supervisorId": "sup1"
+    }
+  ]
+}

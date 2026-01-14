@@ -1,0 +1,44 @@
+{
+  "supervisors": [
+    {
+      "id": "sup1",
+      "fullName": "Mr. Johnson",
+      "email": "johnson@example.com",
+      "username": "johnson123",
+      "password": "pass123",
+      "isActive": true
+    },
+    {
+      "id": "sup2",
+      "fullName": "Mr. Johnson",
+      "email": "johnson@example.com",
+      "username": "johnson123",
+      "password": "pass123",
+      "isActive": true
+    },
+    {
+      "id": "sup3",
+      "fullName": "Mr. Johnson",
+      "email": "johnson@example.com",
+      "username": "johnson123",
+      "password": "pass123",
+      "isActive": true
+    },
+    {
+      "id": "sup4",
+      "fullName": "Mr. Johnson",
+      "email": "johnson@example.com",
+      "username": "johnson123",
+      "password": "pass123",
+      "isActive": true
+    },
+    {
+      "id": "sup5",
+      "fullName": "Ms. Grace",
+      "email": "grace@example.com",
+      "username": "",
+      "password": "",
+      "isActive": false
+    }
+  ]
+}

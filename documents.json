@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "id": "doc1",
+      "studentId": "stu1",
+      "fileUrl": "uploads/report1.pdf",
+      "status": "Pending",
+      "feedback": "",
+      "reviewedBy": ""
+    },
+    {
+      "id": "doc1",
+      "studentId": "stu2",
+      "fileUrl": "uploads/report1.pdf",
+      "status": "Pending",
+      "feedback": "",
+      "reviewedBy": ""
+    },
+    {
+      "id": "doc1",
+      "studentId": "stu3",
+      "fileUrl": "uploads/report1.pdf",
+      "status": "Pending",
+      "feedback": "",
+      "reviewedBy": ""
+    },
+    {
+      "id": "doc2",
+      "studentId": "stu4",
+      "fileUrl": "uploads/report2.pdf",
+      "status": "Pending",
+      "feedback": "",
+      "reviewedBy": ""
+    }
+  ]
+}

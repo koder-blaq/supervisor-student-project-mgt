@@ -1,0 +1,61 @@
+{
+  "students": [
+    {
+      "credentials": {
+        "matric": "2023235020072",
+        "password": "mypassword",
+        "session": "2023/2024"
+      },
+      "token": "mock-token-abc123",
+      "dashboard": {
+        "profile": {
+          "name": "Ridwan Olasunkanmi Mudashiru",
+          "department": "Computer Science",
+          "faculty": "Faculty of Science",
+          "level": "ND2",
+          "year": "Final Year",
+          "session": "2023/2024"
+        },
+        "project": {
+          "title": "Design and Implementation of Project Mangement System",
+          "supervisor": "Mr. Sunday Agbolade",
+          "deadline": "August 15, 2025",
+          "daysLeft": 26,
+          "status": "In Progress",
+          "completion": 75
+        },
+        "submissions": [
+          {
+            "title": "Project Proposal",
+            "status": "Approved",
+            "submittedAgo": "10 days ago",
+            "uploadDate": "2024-11-15",
+            "file": "PDF, 2.3 MB",
+            "feedback": "Good start, proceed to next phase"
+          },
+          {
+            "title": "Literature Review",
+            "status": "Approved",
+            "submittedAgo": "7 days ago",
+            "uploadDate": "2024-12-20",
+            "file": "DOCX, 4.1 MB",
+            "feedback": "Comprehensive review, well structured"
+          },
+          {
+            "title": "Chapter 1-3",
+            "status": "Under Review",
+            "submittedAgo": "2 days ago",
+            "uploadDate": "2025-07-25",
+            "file": "DOCX, 3.2 MB",
+            "feedback": ""
+          }
+        ],
+        "feedback": {
+          "supervisor": "Mr. Sunday Agbolade",
+          "comment": "Excellent work on the literature review. Please proceed with the methodology section.",
+          "date": "2 days ago"
+        }
+      }
+    }
+  ]
+}
